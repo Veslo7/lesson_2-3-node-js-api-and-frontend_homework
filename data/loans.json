@@ -3,12 +3,30 @@
     "id": "l1",
     "borrower": "Алина",
     "quantity": 2,
-    "status": "active"
+    "status": "returned"
   },
   {
     "id": "l2",
     "borrower": "Борис",
     "quantity": 1,
     "status": "returned"
+  },
+  {
+    "id": "8f1ff97c-f8c2-486a-a954-6bed441e4ab4",
+    "borrower": "Вера",
+    "quantity": 3,
+    "status": "active"
+  },
+  {
+    "id": "3e22f4d4-ab42-46b2-9b9c-3b886e8f9166",
+    "borrower": "Б",
+    "quantity": 2,
+    "status": "active"
+  },
+  {
+    "id": "83b47275-93bb-42cf-b2f7-55e21a5caf16",
+    "borrower": "е",
+    "quantity": 1,
+    "status": "active"
   }
 ]
